@@ -1,0 +1,517 @@
+<svg width="1200" height="840" viewBox="0 0 1200 840" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B090C" />
+      <stop offset="55%" stop-color="#140C10" />
+      <stop offset="100%" stop-color="#1C0E14" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B090C" />
+      <stop offset="50%" stop-color="#140C10" />
+      <stop offset="100%" stop-color="#0B090C" />
+    </linearGradient>
+
+    <linearGradient id="termBg" x1="0" y1="0" x2="270" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B090C" />
+      <stop offset="100%" stop-color="#1A0D13" />
+    </linearGradient>
+
+    
+    <radialGradient id="coreGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#9F1239" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B090C" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.5" />
+    </linearGradient>
+
+    
+    <linearGradient id="gridFade" x1="600" y1="190" x2="600" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0" />
+      <stop offset="40%" stop-color="#E11D48" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0.32" />
+    </linearGradient>
+
+    
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDA4AF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#881337" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9F1239" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#4C0519" stop-opacity="0.18" />
+    </linearGradient>
+
+    
+    <linearGradient id="cTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FB7185" />
+      <stop offset="100%" stop-color="#E11D48" />
+    </linearGradient>
+    <linearGradient id="cTopHot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE4E6" />
+      <stop offset="100%" stop-color="#FB7185" />
+    </linearGradient>
+    <linearGradient id="cLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#881337" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#1F0D14" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="cRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4C0519" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#14090D" stop-opacity="0.98" />
+    </linearGradient>
+
+    
+    <linearGradient id="bottomWave" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.85" />
+      <stop offset="45%" stop-color="#9F1239" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B090C" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <filter id="softRedGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="hotGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="heroClip">
+      <rect x="2" y="2" width="1196" height="316" rx="16" />
+    </clipPath>
+  </defs>
+
+  <style>
+    /* Typography */
+    .title-text {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 46px;
+      letter-spacing: 3px;
+      fill: #FFF1F2;
+    }
+    .subtitle-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 17px;
+      letter-spacing: 5px;
+      fill: #FDA4AF;
+    }
+    .tag-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 11px;
+      letter-spacing: 2px;
+      fill: #FB7185;
+    }
+    .pill-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      fill: #FFE4E6;
+    }
+    .tagline-text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 1.5px;
+      fill: #FB7185;
+    }
+    .bio-heading {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      fill: #FFF1F2;
+    }
+    .bio-bold {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      fill: #FFE4E6;
+    }
+    .bio-desc {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 400;
+      font-size: 14px;
+      fill: #E2E8F0;
+    }
+    .term-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+    }
+    .header-txt {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 2.5px;
+      fill: #FB7185;
+      opacity: 0.78;
+    }
+    .cube-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 800;
+      font-size: 10px;
+      fill: #14090D;
+    }
+    .cube-label {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+      font-size: 12.5px;
+      fill: #FDA4AF;
+    }
+    .cube-label-hot {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 700;
+      font-size: 12.5px;
+      fill: #FFE4E6;
+    }
+
+    /* Animations */
+    @keyframes floatCore {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-9px); }
+    }
+    @keyframes spinSlow {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes spinReverse {
+      0% { transform: rotate(360deg); }
+      100% { transform: rotate(0deg); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes scanLine {
+      0% { transform: translateY(0px); opacity: 0; }
+      20% { opacity: 0.45; }
+      80% { opacity: 0.45; }
+      100% { transform: translateY(125px); opacity: 0; }
+    }
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes bob1 { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+    @keyframes bob2 { 0%, 100% { transform: translateY(-4px); } 50% { transform: translateY(3px); } }
+
+    .floating-group { animation: floatCore 5s ease-in-out infinite; }
+    .orbit-cw { transform-origin: 965px 160px; animation: spinSlow 24s linear infinite; }
+    .orbit-ccw { transform-origin: 965px 160px; animation: spinReverse 18s linear infinite; }
+    .status-dot { transform-origin: 84px 67px; animation: pulseDot 2.2s ease-in-out infinite; }
+    .star-1 { animation: twinkle 3.5s ease-in-out infinite; }
+    .star-2 { animation: twinkle 4.8s ease-in-out infinite 1.2s; }
+    .star-3 { animation: twinkle 3.1s ease-in-out infinite 2.1s; }
+    .star-4 { animation: twinkle 5.2s ease-in-out infinite 0.7s; }
+    .grid-scan { animation: scanLine 4.5s linear infinite; }
+    .cursor-blink { animation: blinkCursor 1s infinite; }
+
+    .f1 { animation: bob1 3.6s ease-in-out infinite; }
+    .f2 { animation: bob2 3.8s ease-in-out infinite 0.3s; }
+    .f3 { animation: bob1 3.5s ease-in-out infinite 0.6s; }
+    .f4 { animation: bob1 3.2s ease-in-out infinite 0.2s; }
+    .f5 { animation: bob2 3.7s ease-in-out infinite 0.5s; }
+    .f6 { animation: bob1 3.9s ease-in-out infinite 0.8s; }
+    .f7 { animation: bob2 3.6s ease-in-out infinite 0.4s; }
+  </style>
+
+  
+  
+  
+  <g clip-path="url(#heroClip)">
+    <rect x="2" y="2" width="1196" height="316" rx="16" fill="url(#bgGrad)" />
+    <circle cx="965" cy="160" r="240" fill="url(#coreGlow)" />
+
+    
+    <circle cx="480" cy="48" r="1.5" fill="#FDA4AF" class="star-1" />
+    <circle cx="620" cy="75" r="1.2" fill="#FB7185" class="star-2" />
+    <circle cx="740" cy="42" r="1.8" fill="#FFE4E6" class="star-3" />
+    <circle cx="810" cy="95" r="1.3" fill="#FDA4AF" class="star-4" />
+    <circle cx="1110" cy="52" r="1.6" fill="#FB7185" class="star-1" />
+    <circle cx="540" cy="135" r="1.1" fill="#FFE4E6" class="star-2" />
+    <circle cx="715" cy="150" r="1.4" fill="#FDA4AF" class="star-3" />
+    <circle cx="1145" cy="120" r="1.3" fill="#FB7185" class="star-4" />
+
+    
+    <g stroke="url(#gridFade)" stroke-width="1">
+      <line x1="0" y1="205" x2="1200" y2="205" />
+      <line x1="0" y1="225" x2="1200" y2="225" />
+      <line x1="0" y1="250" x2="1200" y2="250" />
+      <line x1="0" y1="280" x2="1200" y2="280" />
+      <line x1="0" y1="315" x2="1200" y2="315" />
+      <line x1="600" y1="190" x2="80" y2="320" />
+      <line x1="600" y1="190" x2="260" y2="320" />
+      <line x1="600" y1="190" x2="430" y2="320" />
+      <line x1="600" y1="190" x2="600" y2="320" />
+      <line x1="600" y1="190" x2="770" y2="320" />
+      <line x1="600" y1="190" x2="940" y2="320" />
+      <line x1="600" y1="190" x2="1120" y2="320" />
+    </g>
+
+    <line x1="0" y1="195" x2="1200" y2="195" stroke="#FB7185" stroke-width="1.5" stroke-opacity="0.4" class="grid-scan" />
+
+    
+    <g stroke="#FB7185" stroke-width="2" stroke-opacity="0.65" fill="none">
+      <path d="M 24 46 L 24 24 L 46 24" />
+      <path d="M 1154 24 L 1176 24 L 1176 46" />
+      <path d="M 24 274 L 24 296 L 46 296" />
+      <path d="M 1154 296 L 1176 296 L 1176 274" />
+    </g>
+
+    
+    <rect x="68" y="53" width="235" height="28" rx="6" fill="#231117" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1" />
+    <circle cx="84" cy="67" r="4" fill="#FB7185" class="status-dot" filter="url(#nodeGlow)" />
+    <text x="98" y="71" class="tag-text">INFRASTRUCTURE // SEC</text>
+
+    <text x="68" y="132" class="title-text" filter="url(#softRedGlow)">SINA DEHESHYAR</text>
+    <text x="70" y="166" class="subtitle-text">@SHAMARTA  •  SYSTEMS &amp; CLOUD</text>
+    <line x1="68" y1="186" x2="650" y2="186" stroke="#FB7185" stroke-opacity="0.2" stroke-width="1" />
+
+    
+    <g transform="translate(68, 212)">
+      <rect x="0" y="0" width="116" height="34" rx="7" fill="#1D0F14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1" />
+      <text x="58" y="21" text-anchor="middle" class="pill-text">CLOUD ENG</text>
+    </g>
+    <g transform="translate(196, 212)">
+      <rect x="0" y="0" width="90" height="34" rx="7" fill="#1D0F14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1" />
+      <text x="45" y="21" text-anchor="middle" class="pill-text">LINUX</text>
+    </g>
+    <g transform="translate(298, 212)">
+      <rect x="0" y="0" width="110" height="34" rx="7" fill="#1D0F14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1" />
+      <text x="55" y="21" text-anchor="middle" class="pill-text">SECURITY</text>
+    </g>
+    <g transform="translate(420, 212)">
+      <rect x="0" y="0" width="96" height="34" rx="7" fill="#1D0F14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1" />
+      <text x="48" y="21" text-anchor="middle" class="pill-text">PYTHON</text>
+    </g>
+    <g transform="translate(528, 212)">
+      <rect x="0" y="0" width="112" height="34" rx="7" fill="#1D0F14" fill-opacity="0.88" stroke="#FB7185" stroke-opacity="0.4" stroke-width="1" />
+      <text x="56" y="21" text-anchor="middle" class="pill-text">MIKROTIK</text>
+    </g>
+
+    
+    <g class="orbit-cw">
+      <ellipse cx="965" cy="160" rx="115" ry="44" transform="rotate(-24 965 160)" stroke="#FB7185" stroke-opacity="0.38" stroke-width="1.2" stroke-dasharray="6 5" fill="none" />
+      <circle cx="860" cy="206" r="4" fill="#FDA4AF" filter="url(#nodeGlow)" />
+      <circle cx="1070" cy="114" r="3" fill="#E11D48" filter="url(#nodeGlow)" />
+    </g>
+    <g class="orbit-ccw">
+      <ellipse cx="965" cy="160" rx="115" ry="44" transform="rotate(24 965 160)" stroke="#E11D48" stroke-opacity="0.45" stroke-width="1.2" fill="none" />
+      <circle cx="860" cy="114" r="3.5" fill="#FB7185" filter="url(#nodeGlow)" />
+      <circle cx="1070" cy="206" r="4" fill="#FFE4E6" filter="url(#nodeGlow)" />
+    </g>
+
+    <g class="floating-group">
+      <polygon points="965,86 1029,123 1029,197 965,234 901,197 901,123" fill="none" stroke="#FB7185" stroke-opacity="0.35" stroke-width="1.2" />
+      <polygon points="965,104 1013,132 965,160 917,132" fill="url(#cubeTop)" stroke="#FDA4AF" stroke-width="1.4" />
+      <polygon points="917,132 965,160 965,216 917,188" fill="url(#cubeLeft)" stroke="#FB7185" stroke-width="1.4" />
+      <polygon points="1013,132 965,160 965,216 1013,188" fill="url(#cubeRight)" stroke="#E11D48" stroke-width="1.4" />
+      <line x1="965" y1="86" x2="965" y2="104" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1" />
+      <line x1="1029" y1="123" x2="1013" y2="132" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1" />
+      <line x1="901" y1="123" x2="917" y2="132" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1" />
+      <line x1="965" y1="216" x2="965" y2="234" stroke="#FB7185" stroke-opacity="0.5" stroke-width="1" />
+      <polygon points="965,148 976,160 965,172 954,160" fill="#FFE4E6" filter="url(#nodeGlow)" />
+      <circle cx="965" cy="160" r="3" fill="#E11D48" />
+      <circle cx="965" cy="104" r="2.8" fill="#FFE4E6" />
+      <circle cx="1013" cy="132" r="2.8" fill="#FDA4AF" />
+      <circle cx="917" cy="132" r="2.8" fill="#FDA4AF" />
+      <circle cx="965" cy="216" r="2.8" fill="#FB7185" />
+    </g>
+  </g>
+  <rect x="2" y="2" width="1196" height="316" rx="16" stroke="url(#borderGrad)" stroke-width="1.5" fill="none" />
+
+  
+  
+  
+  <g transform="translate(600, 360)">
+    <text x="0" y="0" text-anchor="middle" class="tagline-text">Building Resilient Cloud Infrastructure &amp; Secure Networks</text>
+    <rect x="332" y="-16" width="10" height="20" fill="#FB7185" class="cursor-blink" />
+  </g>
+
+  
+  
+  
+  <g transform="translate(2, 390)">
+    
+    <rect x="0" y="0" width="1196" height="225" rx="12" fill="url(#cardBg)" stroke="#FB7185" stroke-opacity="0.28" stroke-width="1.2" />
+    
+    <line x1="315" y1="0" x2="315" y2="225" stroke="#FB7185" stroke-opacity="0.22" stroke-width="1.2" />
+
+    
+    <g transform="translate(22, 16)">
+      <rect x="0" y="0" width="270" height="193" rx="10" fill="url(#termBg)" stroke="#FB7185" stroke-opacity="0.35" />
+      <line x1="0" y1="26" x2="270" y2="26" stroke="#FB7185" stroke-opacity="0.2" />
+      <circle cx="16" cy="13" r="4" fill="#E11D48" />
+      <circle cx="29" cy="13" r="4" fill="#FB7185" fill-opacity="0.5" />
+      <circle cx="42" cy="13" r="4" fill="#FDA4AF" fill-opacity="0.3" />
+      <text x="145" y="17" text-anchor="middle" class="term-code" fill="#9F1239">root@shamarta:~#</text>
+
+      <text x="14" y="48" class="term-code" fill="#FB7185" font-weight="700">$ systemctl status cloud-sec</text>
+      <text x="14" y="68" class="term-code" fill="#FDA4AF">● Active: hardened (running)</text>
+      <text x="14" y="92" class="term-code" fill="#FB7185" font-weight="700">$ ./deploy.py --cluster=prod</text>
+      <text x="14" y="112" class="term-code" fill="#FFE4E6">[OK] BGP / MikroTik Routing</text>
+      <text x="14" y="130" class="term-code" fill="#FFE4E6">[OK] Zero-Trust Firewall</text>
+      <text x="14" y="148" class="term-code" fill="#FFE4E6">[OK] Linux Kernel Tuned</text>
+
+      <text x="14" y="174" class="term-code" fill="#FB7185" font-weight="700">&gt; Ready_</text>
+      <rect x="68" y="164" width="7" height="12" fill="#FB7185" class="cursor-blink" />
+    </g>
+
+    
+    <g transform="translate(345, 38)">
+      <text x="0" y="0" class="bio-heading">👋  Hey, I'm Sina Deheshyar</text>
+
+      <g transform="translate(8, 34)">
+        <circle cx="0" cy="-4" r="3" fill="#FB7185" />
+        <text x="16" y="0" class="bio-bold">☁️  Cloud Engineering <tspan class="bio-desc">— Scalable infrastructure, containers, CI/CD &amp; cloud architecture</tspan></text>
+      </g>
+
+      <g transform="translate(8, 66)">
+        <circle cx="0" cy="-4" r="3" fill="#FB7185" />
+        <text x="16" y="0" class="bio-bold">🐧  Linux &amp; Systems <tspan class="bio-desc">— Server administration, kernel tuning, bash &amp; automation</tspan></text>
+      </g>
+
+      <g transform="translate(8, 98)">
+        <circle cx="0" cy="-4" r="3" fill="#FB7185" />
+        <text x="16" y="0" class="bio-bold">🛡️  Cybersecurity <tspan class="bio-desc">— SOC monitoring, threat detection, hardening &amp; zero-trust defense</tspan></text>
+      </g>
+
+      <g transform="translate(8, 130)">
+        <circle cx="0" cy="-4" r="3" fill="#FB7185" />
+        <text x="16" y="0" class="bio-bold">🐍  Python &amp; Automation <tspan class="bio-desc">— Backend APIs, security tooling &amp; infrastructure scripts</tspan></text>
+      </g>
+
+      <g transform="translate(8, 162)">
+        <circle cx="0" cy="-4" r="3" fill="#FB7185" />
+        <text x="16" y="0" class="bio-bold">🌐  MikroTik &amp; Networking <tspan class="bio-desc">— Enterprise routing, BGP/OSPF, VPNs &amp; firewall design</tspan></text>
+      </g>
+    </g>
+  </g>
+
+  
+  
+  
+  <g transform="translate(2, 635)">
+    <rect x="0" y="0" width="1196" height="185" rx="14" fill="url(#cardBg)" stroke="#FB7185" stroke-opacity="0.28" stroke-width="1.2" />
+    <text x="32" y="28" class="header-txt">// 3D ISOMETRIC INFRASTRUCTURE STACK MATRIX</text>
+
+    
+    <g transform="translate(110, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f1">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">AWS</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">Cloud Infra</text>
+    </g>
+
+    
+    <g transform="translate(273, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f2">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">SH</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">Linux</text>
+    </g>
+
+    
+    <g transform="translate(436, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f3">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">SEC</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">Security</text>
+    </g>
+
+    
+    <g transform="translate(598, 50)">
+      <ellipse cx="0" cy="74" rx="26" ry="7" fill="#FB7185" fill-opacity="0.35" />
+      <g class="f4" filter="url(#hotGlow)">
+        <polygon points="0,0 30,16 0,32 -30,16" fill="url(#cTopHot)" stroke="#FFF1F2" stroke-width="1.2" />
+        <polygon points="-30,16 0,32 0,65 -30,49" fill="url(#cLeft)" stroke="#FB7185" stroke-width="1.2" />
+        <polygon points="30,16 0,32 0,65 30,49" fill="url(#cRight)" stroke="#FB7185" stroke-width="1.2" />
+        <text x="0" y="19" text-anchor="middle" class="cube-code">CORE</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label-hot">Cloud &amp; Sec</text>
+    </g>
+
+    
+    <g transform="translate(760, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f5">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">PY</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">Python</text>
+    </g>
+
+    
+    <g transform="translate(923, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f6">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">ROS</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">MikroTik</text>
+    </g>
+
+    
+    <g transform="translate(1086, 50)">
+      <ellipse cx="0" cy="74" rx="22" ry="6" fill="#E11D48" fill-opacity="0.22" />
+      <g class="f7">
+        <polygon points="0,0 28,15 0,30 -28,15" fill="url(#cTop)" stroke="#FDA4AF" stroke-width="0.8" />
+        <polygon points="-28,15 0,30 0,62 -28,47" fill="url(#cLeft)" stroke="#FB7185" stroke-opacity="0.4" stroke-width="0.8" />
+        <polygon points="28,15 0,30 0,62 28,47" fill="url(#cRight)" stroke="#E11D48" stroke-opacity="0.4" stroke-width="0.8" />
+        <text x="0" y="18" text-anchor="middle" class="cube-code">K8S</text>
+      </g>
+      <text x="0" y="104" text-anchor="middle" class="cube-label">Containers</text>
+    </g>
+  </g>
+
+  
+  <path d="M 2 832 Q 350 822 700 838 L 2 838 Z" fill="url(#bottomWave)" />
+</svg>
